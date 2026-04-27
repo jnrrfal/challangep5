@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+.banner {
+    background: url('1.png') no-repeat center;
+    background-size: cover;
+    height: 500px;
+}
+
+
+.overlay {
+    background: rgba(0, 0, 0, 0.3);
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+.navbar {
+    background: #9e9e9e;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+}
+
+.navbar li {
+    padding: 12px 20px;
+    color: white;
+    font-size: 12px;
+}
+
+
+.container {
+    display: flex;
+}
+
+
+.biodata {
+    width: 30%;
+    background: #a8dcd9;
+    padding: 20px;
+}
+
+.biodata h3 {
+    margin-bottom: 10px;
+}
+
+.biodata img {
+    width: 100%;
+    margin: 10px 0;
+}
+
+.biodata p {
+    font-size: 12px;
+}
+
+
+.pengalaman {
+    width: 70%;
+    padding: 20px;
+}
+
+.pengalaman h3 {
+    margin-bottom: 10px;
+}
+
+.pengalaman table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.pengalaman th {
+    background: #cdeeee;
+}
+
+.pengalaman th, .pengalaman td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+/* Footer */
+footer {
+    background: #9e9e9e;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    color: white;
+}
